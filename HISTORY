@@ -1,5 +1,35 @@
-text2skin-anthra_1920_FSE Revision History
--------------------------------------------
+anthra_FSE Revision History
+---------------------------
+
+2026-11-16: Version 1.0.0
+
+- Port of anthra_1920_FSE 0.1.3 by Tomas Saxer to text2skin 2.0 (skin
+  format 1.2) under the new name anthra_FSE.
+- screenBase abs1920x1080: the skin scales itself to the size of the OSD.
+- The build options of Make.config are options of the skin, set at runtime
+  in the setup menu of text2skin: channel logos and their path, separator
+  logos and their path, main menu logos, main menu font, timer info in the
+  main menu, blinking running recordings, EPG and recording images, signal
+  display.
+- Menu items 58 pixels high (HEIGHT58), the variant with 68 pixels is not
+  taken over.
+- The lists of the menu logos from anthra_conf are part of the skin file
+  (including the entries for the menu of yaVDR), anthra_conf is removed.
+- EPG images and recording images from a scraper plugin (tokens
+  {PresentPoster} and {RecordingPoster}).
+- All windows true colour (bpp 32).
+- From the Debian package: the video size is shown for UHD as well, the menu
+  backgrounds use images that exist, four names in the lists of the menu
+  logos are corrected, the submenu logos use the path of the channel logos.
+- Makefile: the skin file is put together from xml/*.xml, directories from
+  vdr.pc, option titles and values in the translation template. Removed:
+  Make.config, the generated skin file and its backup, the old RelaxNG
+  schema, compiled translations, the patches folder.
+- Translations in UTF-8, options translated into de, es, fi, fr, it, nl.
+
+
+text2skin-anthra_1920_FSE Revision History (Tomas Saxer)
+---------------------------------------------------------
 2014-03-23: Version 0.1.3
 - Some small fixes
 - Adjustments for compatibility with VDR-2.x.x

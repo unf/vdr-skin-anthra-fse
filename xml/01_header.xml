@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<skin version="1.2" name="anthra_FSE" screenBase="abs1920x1080">
+<options>
+	<option name="ChannelLogos" type="choice" values="right,left,none" default="right" title="Channel logos"/>
+	<option name="LogoPath" type="string" default="/var/lib/vdr/channellogos" title="Path of the channel logos"/>
+	<option name="SeparatorLogos" type="choice" values="left,right,none" default="left" title="Separator logos"/>
+	<option name="SeparatorLogoPath" type="string" default="../liquid-logos4separator" title="Path of the separator logos"/>
+	<option name="MenuLogos" type="bool" default="1" title="Main menu logos"/>
+	<option name="MenuFont" type="choice" values="default,small,large" default="default" title="Main menu font"/>
+	<option name="TimerInfo" type="bool" default="1" title="Timer info in the main menu"/>
+	<option name="RunningTimerBlink" type="bool" default="1" title="Running recordings blink"/>
+	<option name="EpgImages" type="bool" default="1" title="EPG images (scraper)"/>
+	<option name="RecordingImages" type="bool" default="1" title="Recording images (scraper)"/>
+	<option name="Signal" type="choice" values="graph,digit" default="graph" title="Signal display"/>
+</options>
+
+<!--Sun, 23 Mar 2014 19:35:01-->
+
+<!--######################################################################################
+ 
+anthra-skins are dark HD and HD-Ready skins for vdr-text2skin
+        
+Copyright (C) 2010 - 2014   Tomas Saxer <tsaxer@gmx.de>
+    
+This program is free software; you can redistribute it and/or modify it under the terms of 
+the GNU General Public License as published by the Free Software Foundation; either 
+version 2 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; 
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. 
+See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program; 
+if not, write to the Free Software Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, 
+MA 02110, USA
+
+#######################################################################################-->

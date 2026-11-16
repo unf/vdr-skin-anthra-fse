@@ -6,9 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: anthra_1920_FSE\n"
-"Report-Msgid-Bugs-To: <>\n"
-"POT-Creation-Date: 2014-03-25 19:19+0100\n"
-"PO-Revision-Date: 2012-02-04 09:59+0100\n"
+"Report-Msgid-Bugs-To: <https://github.com/unf/vdr-skin-anthra-fse/issues>\n"
+"POT-Creation-Date: 2026-11-16 12:20+0100\n"
+"PO-Revision-Date: 2026-11-16 15:00+0100\n"
 "Last-Translator: Tomas Saxer <tsaxer@gmx.de>\n"
 "Language-Team: \n"
 "Language: de\n"
@@ -52,84 +52,65 @@ msgstr "bis"
 msgid "Recording"
 msgstr "Aufzeichnung"
 
-msgid "hour"
-msgstr "Uhr"
-
-msgid "cutted"
-msgstr "geschnitten"
-
-msgid "Channel"
-msgstr "Kanal"
-
-msgid "Filesize"
-msgstr "Dateigröße"
-
 msgid "Volume"
 msgstr "Lautstärke "
 
 msgid "Mute"
 msgstr "Stumm"
 
-#, fuzzy
-#~ msgid "Timer"
-#~ msgstr "Timer"
+msgid "Channel logos"
+msgstr "Senderlogos"
 
-#~ msgid "Now"
-#~ msgstr "Jetzt"
+msgid "Path of the channel logos"
+msgstr "Pfad der Senderlogos"
 
-#~ msgid "Next"
-#~ msgstr "Nächste"
+msgid "Separator logos"
+msgstr "Trennerlogos"
 
-#~ msgid "Video"
-#~ msgstr "Video"
+msgid "Path of the separator logos"
+msgstr "Pfad der Trennerlogos"
 
-#~ msgid "Applications"
-#~ msgstr "Applikationen"
+msgid "Main menu logos"
+msgstr "Logos im Hauptmenü"
 
-#~ msgid "Web"
-#~ msgstr "Web"
+msgid "Main menu font"
+msgstr "Schrift im Hauptmenü"
 
-#~ msgid "Internet"
-#~ msgstr "Internet"
+msgid "Timer info in the main menu"
+msgstr "Timer-Info im Hauptmenü"
 
-#~ msgid "Media"
-#~ msgstr "Medien"
+msgid "Running recordings blink"
+msgstr "Laufende Aufnahmen blinken"
 
-#~ msgid "XBMC on graphtft Display"
-#~ msgstr "XBMC on graphtft Display"
+msgid "EPG images (scraper)"
+msgstr "EPG-Bilder (Scraper)"
 
-#~ msgid "Games"
-#~ msgstr "Spiele"
+msgid "Recording images (scraper)"
+msgstr "Aufnahmebilder (Scraper)"
 
-#~ msgid "Tools"
-#~ msgstr "Tools"
+msgid "Signal display"
+msgstr "Signalanzeige"
 
-#~ msgid "Xterm"
-#~ msgstr "Xtrem"
+msgid "right"
+msgstr "rechts"
 
-#~ msgid "System"
-#~ msgstr "System"
+msgid "left"
+msgstr "links"
 
-#~ msgid "Safely remove usb mass storage"
-#~ msgstr "USB Massenspeicher sicher entfernen"
+msgid "none"
+msgstr "keine"
 
-#~ msgid "Update vdr recordings list"
-#~ msgstr "Aufnahmen-Liste aktualisieren"
+msgid "default"
+msgstr "normal"
 
-#~ msgid "Restart vdr"
-#~ msgstr "VDR neu starten"
+msgid "small"
+msgstr "klein"
 
-#~ msgid "Reboot system"
-#~ msgstr "Rechner neu starten"
+msgid "large"
+msgstr "groß"
 
-#~ msgid "Shutdown system"
-#~ msgstr "System herunterfahren"
+msgid "graph"
+msgstr "Grafik"
 
-#~ msgid "Audio"
-#~ msgstr "Audio"
-
-#~ msgid "Length"
-#~ msgstr "Länge"
-
-#~ msgid "bis"
-#~ msgstr "until"
+msgid "digit"
+msgstr "Zahlen"
