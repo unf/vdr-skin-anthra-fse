@@ -98,7 +98,7 @@
  <!--NOMAINMENULOGOS-->			<rectangle x1="24" x2="25"  y1="7" y2="74"  color="#FF868686"/>
  <!--NOMAINMENULOGOS-->			<rectangle x1="25" x2="26"  y1="7" y2="74"  color="#FF868686"/>
  <!--NOMAINMENULOGOS-->			<rectangle x1="26" x2="27"  y1="7" y2="73"  color="Black"/>				
- <!--NOMAINMENULOGOS-->			<image x1="28" x2="556"  y1="7" y2="73"  path="images/menuBGShort.png"/>
+ <!--NOMAINMENULOGOS-->			<image x1="28" x2="556"  y1="7" y2="73"  path="images/menuBG.png"/>
  <!--NOMAINMENULOGOS-->			<rectangle x1="19" x2="556"  y1="73" y2="74"  color="Black"/>				
  <!--NOMAINMENULOGOS-->		</block>
  <!--DEFAULTMENUFONT-->		<text x1="40" x2="530" y1="19" y2="55" color="TextButton" font="VDRSymbols Sans:Book@36">{MenuGroup}</text>
