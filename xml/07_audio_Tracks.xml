@@ -12,7 +12,7 @@
 		<image x1="25" x2="556"  y1="8" y2="74"  condition="not(IsMenuCurrent)"  path="images/menuBGLow.png"/>
 		<image x1="25" x2="556"  y1="7" y2="73"  condition="{IsMenuCurrent}"  path="images/menuBG.png"/>
 		<text x1="40" x2="150" y1="18" y2="54" condition="{MenuCurrent}" color="TextHigh" font="VDRSymbols Sans:Book@32" align="left"> {MenuTitle}:</text>
-		<text x1="160" x2="510" y1="18" y2="54" color="TextLow" font="VDRSymbols Sans:Book@32" align="right">{MenuItem}</text>
-		<text x1="160" x2="510" y1="18" y2="54" color="TextHigh" font="VDRSymbols Sans:Book@32" align="left"> {MenuCurrent}</text>
+		<text x1="40" x2="510" y1="18" y2="54" color="TextLow" font="VDRSymbols Sans:Book@32" align="right">{MenuItem}</text>
+		<text x1="160" x2="550" y1="18" y2="54" color="TextHigh" font="VDRSymbols Sans:Book@32" align="left"> {MenuCurrent}</text>
 	</list>	
 </display>
