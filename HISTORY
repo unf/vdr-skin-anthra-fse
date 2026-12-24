@@ -1,6 +1,12 @@
 anthra_FSE Revision History
 ---------------------------
 
+2026-12-24: Version 1.0.1
+
+- Audio tracks: the list shows up to five tracks instead of three, a fourth
+  one was not visible until it was selected. The fields for the names of the
+  tracks are wider, names like "ohne Audiodeskription" were cut off.
+
 2026-11-16: Version 1.0.0
 
 - Port of anthra_1920_FSE 0.1.3 by Tomas Saxer to text2skin 2.0 (skin
